@@ -26,9 +26,9 @@ N_FOLDS_INNER <- 5L
 
 # Penalized regression tuning grid for lambda (glmnet uses lambda; we tune over a grid)
 # We'll generate lambda values on a log10 scale: 10^seq(LOG10_LAMBDA_MIN, LOG10_LAMBDA_MAX, length.out = N_LAMBDA)
-LOG10_LAMBDA_MIN <- -5
-LOG10_LAMBDA_MAX <-  2
-N_LAMBDA <- 25L
+LOG10_LAMBDA_MIN <- -8
+LOG10_LAMBDA_MAX <-  4
+N_LAMBDA <- 35L
 
 # Polynomial / interaction feature settings (keep search space small & documented)
 POLY_DEGREES <- c(1L, 2L)        # try linear vs quadratic (add 3 only if needed)
